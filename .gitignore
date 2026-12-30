@@ -1,0 +1,6 @@
+*.exe
+*.dll
+*.pdb
+*.user
+*.log
+state.txt
